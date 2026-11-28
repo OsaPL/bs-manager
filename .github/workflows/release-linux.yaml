@@ -53,14 +53,14 @@ jobs:
 
             - name: Build deb
               if: matrix.os == 'ubuntu-latest'
-              run: pnpm exec electron-builder --config electron-builder.config.js --publish always --linux deb --x64
+              run: pnpm exec electron-builder --config electron-builder.config.js --linux deb --x64
 
             - name: Build rpm
               if: matrix.os == 'ubuntu-latest'
-              run: pnpm exec electron-builder --config electron-builder.config.js --publish always --linux rpm --x64
+              run: pnpm exec electron-builder --config electron-builder.config.js --linux rpm --x64
 
             - name: Build flatpak
-              run: env DEBUG="@malept/flatpak-bundler" pnpm exec electron-builder --config electron-builder.config.js --publish always --linux flatpak
+              run: env DEBUG="@malept/flatpak-bundler" pnpm exec electron-builder --config electron-builder.config.js --linux flatpak
 
             - name: Upload artifact
               uses: actions/upload-artifact@v4
