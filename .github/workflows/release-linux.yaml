@@ -2,9 +2,6 @@
 
 name: Release Linux
 
-env:
-  GH_TOKEN: ${{ secrets.GH_TOKEN }}
-
 on:
     workflow_dispatch:
 
